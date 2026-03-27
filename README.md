@@ -1,1 +1,2 @@
 # CyberSecurityPortfolio
+Welcome to my Cybersecurity portfolio! Thanks for stopping by. A little bit about me... I am a dedicated career-changer transitioning into Cybersecurity after X years in the (insert previous industry). I recently completed my training with Merit America, which involved 5 months of intensive professional development, completion of the Google Cybersecurity Professional Certificate, and several hands-on technical projects.
